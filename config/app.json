@@ -1,6 +1,12 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Zxy Ai Pro",
+  "packageName": "com.tokokeren.app",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "video",
+    "audio",
+    "location",
+    "file_manager"
+  ]
 }
